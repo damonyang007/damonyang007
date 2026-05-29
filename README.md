@@ -34,8 +34,8 @@ I build tools that turn *"wouldn't it be cool if..."* into actual running softwa
 ## ⚡ Quick Stats
 
 <p align="center">
-  <img height="150em" src="https://github-readme-stats.vercel.app/api?username=damonyang007&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" />
-  <img height="150em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=damonyang007&layout=compact&theme=tokyonight&hide_border=true" />
+  <img height="150em" src="https://github-readme-stats.vercel.app/api?username=damonyang007&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&include_all_commits=true" />
+  <img height="150em" src="https://github-readme-stats.vercel.app/api/top-langs?username=damonyang007&layout=compact&theme=tokyonight&hide_border=true" />
 </p>
 
 ---
@@ -52,7 +52,7 @@ I build tools that turn *"wouldn't it be cool if..."* into actual running softwa
 
 Got a cool project or idea? I'm always down for interesting collaborations.
 
-- 📧 **Email:** yangjialin@imydao.com
+- 📧 **Email:** 18832501215@163.com
 - 💬 **WeChat/Other:** DM me on GitHub
 
 ---
