@@ -31,11 +31,14 @@ I build tools that turn *"wouldn't it be cool if..."* into actual running softwa
 
 ---
 
-## ⚡ Quick Stats
+## ⚡ Activity
 
 <p align="center">
-  <img height="150em" src="https://streak-stats.demolab.com?user=damonyang007&theme=tokyonight&hide_border=true" />
-  <img height="150em" src="https://ghchart.rshah.org/damonyang007" alt="Contribution Graph" />
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=damonyang007&theme=tokyo-night&hide_border=true&area=true" width="85%" />
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=damonyang007&theme=tokyonight&hide_border=true" />
 </p>
 
 ---
